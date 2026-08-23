@@ -20,6 +20,7 @@ export const Header = (personalInfo) => {
           <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
           <a href="#trayectoria" class="nav-link">Trayectoria</a>
           <a href="#proyectos" class="nav-link">Proyectos</a>
+          <a href="#actualidad" class="nav-link">Actualidad</a>
           <a href="#articulos" class="nav-link">Artículos</a>
           <a href="#habilidades" class="nav-link">Habilidades</a>
           <a href="#contacto" class="nav-link">Contacto</a>

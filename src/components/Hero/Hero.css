@@ -7,13 +7,18 @@
   overflow: hidden;
 }
 
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
 .hero-content {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  max-width: 860px;
-  margin: 0 auto;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .hero-badge {
@@ -40,12 +45,14 @@
 }
 
 .hero-title {
-  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-size: clamp(2.7rem, 6vw, 5.4rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;
   margin-bottom: 1rem;
 }
+
+.hero-kicker { color: var(--text-main); font-weight: 700; margin-bottom: .5rem; }
 
 .hero-role {
   font-size: clamp(1.1rem, 2.2vw, 1.4rem);
@@ -77,6 +84,13 @@
   gap: 1rem;
 }
 
+.hero-portrait-wrap { position: relative; max-width: 430px; justify-self: end; }
+.hero-portrait { position: relative; z-index: 1; aspect-ratio: 1; object-fit: cover; border-radius: 42% 42% 20% 20%; border: 1px solid rgba(255,255,255,.16); box-shadow: var(--shadow-md); }
+.portrait-accent { position: absolute; inset: -8% -8% 8% 10%; border-radius: 48% 48% 24% 24%; background: var(--gradient-primary); opacity: .65; filter: saturate(.75); transform: rotate(4deg); }
+.portrait-note { position: absolute; z-index: 2; right: -1rem; bottom: 1.25rem; display: flex; flex-direction: column; padding: .8rem 1rem; background: rgba(11,15,25,.88); border: 1px solid var(--border-glow); border-radius: var(--radius-md); backdrop-filter: blur(12px); box-shadow: var(--shadow-md); }
+.portrait-note strong { font-size: .84rem; }
+.portrait-note span { color: var(--text-secondary); font-size: .72rem; }
+
 .social-pill {
   display: inline-flex;
   align-items: center;
@@ -102,6 +116,12 @@
   .hero-actions, .hero-socials { width: 100%; flex-direction: column; }
   .hero-actions a, .social-pill { width: 100%; }
   .hero-description { font-size: 1rem; }
+}
+
+@media (max-width: 900px) {
+  .hero-layout { grid-template-columns: 1fr; }
+  .hero-content { align-items: center; text-align: center; }
+  .hero-portrait-wrap { justify-self: center; max-width: 330px; margin-top: 1rem; }
 }
 
 @keyframes pulseGlow {

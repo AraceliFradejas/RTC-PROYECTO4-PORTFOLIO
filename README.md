@@ -19,6 +19,7 @@ El enlace a la aplicación se incorporará cuando finalice el desarrollo y se pu
 - **Alternador dinámico de Experiencia y Estudios**: Sistema de pestañas interactivo gestionado por eventos en JavaScript para cambiar en tiempo real entre la trayectoria profesional y la formación/certificaciones.
 - **Galería de Proyectos**: Tarjetas interactivas con descripción, etiquetas tecnológicas y accesos directos a repositorios de GitHub y demos en producción.
 - **Sección de Artículos y Publicaciones**: Enlaces directos a artículos publicados en Medium sobre Inteligencia Artificial, transformación digital y mujeres en STEM (*The Scully Effect*).
+- **Actividad profesional reciente**: Selección de publicaciones de LinkedIn sobre negocio, tecnología e Inteligencia Artificial.
 - **Stack Tecnológico y Habilidades**: Presentación estructurada de competencias en Frontend, Inteligencia Artificial / Data y herramientas Low-Code.
 - **Sección de Contacto**: Canales directos para conectar a través de LinkedIn, GitHub, Medium y correo electrónico.
 
@@ -26,9 +27,11 @@ El enlace a la aplicación se incorporará cuando finalice el desarrollo y se pu
 
 ```text
 ├── public/
+│   ├── araceli-fradejas.jpg
 │   └── favicon.svg
 ├── src/
 │   ├── components/
+│   │   ├── Activity/
 │   │   ├── About/
 │   │   │   ├── About.css
 │   │   │   └── About.js

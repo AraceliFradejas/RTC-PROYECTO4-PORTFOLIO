@@ -163,6 +163,27 @@ export const articles = [
   }
 ];
 
+export const activity = [
+  {
+    label: 'Visión profesional',
+    title: 'Romper la barrera entre negocio y tecnología',
+    text: 'Profundizar en programación e IA para entender, cuestionar y conectar mejor las soluciones que lidero.',
+    url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_negocio-tecnolog%C3%ADa-liderar-activity-7380840495222124544-9LkN'
+  },
+  {
+    label: 'Divulgación',
+    title: 'IA que funciona, no solo en PowerPoint',
+    text: 'Una mirada práctica a los agentes, los LLMs, la adopción y el cambio cultural desde la experiencia real.',
+    url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_ia-llms-iaagents-activity-7387359699383431171-whzB'
+  },
+  {
+    label: 'Innovación',
+    title: 'Tecnología al servicio de las personas',
+    text: 'Innovación, datos, IA y ciberseguridad construidos desde la colaboración y con un propósito claro.',
+    url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_innovaci%C3%B3n-inteligenciartificial-ia-activity-7491399043684667392-9-mo'
+  }
+];
+
 export const skillCategories = [
   {
     category: 'Desarrollo Web Frontend',
