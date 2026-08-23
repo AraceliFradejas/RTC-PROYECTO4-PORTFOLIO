@@ -1,11 +1,11 @@
 import './About.css';
 
-export const About = ({ about }) => `
+export const About = ({ about }, copy) => `
   <section class="section-wrapper" id="sobre-mi">
     <div class="container">
       <header class="section-header">
-        <span class="section-badge">Sobre mí</span>
-        <h2 class="section-title">Negocio y tecnología, <span class="gradient-text">en el mismo equipo</span></h2>
+        <span class="section-badge">${copy.aboutBadge}</span>
+        <h2 class="section-title">${copy.aboutTitle} <span class="gradient-text">${copy.aboutHighlight}</span></h2>
       </header>
       <div class="about-grid">
         <article class="about-card-main">

@@ -1,5 +1,5 @@
 import './styles/style.css';
-import { personalInfo, experiences, education, projects, articles, activity, skillCategories } from './data/portfolioData.js';
+import { getPortfolioContent, ui } from './data/i18n.js';
 import { Header, initHeaderEvents } from './components/Header/Header.js';
 import { Hero } from './components/Hero/Hero.js';
 import { About } from './components/About/About.js';
@@ -12,21 +12,33 @@ import { Contact } from './components/Contact/Contact.js';
 import { Footer } from './components/Footer/Footer.js';
 
 const app = document.querySelector('#app');
+let language = localStorage.getItem('portfolio-language') || 'es';
 
-app.innerHTML = `
-  ${Header(personalInfo)}
-  <main>
-    ${Hero(personalInfo)}
-    ${About(personalInfo)}
-    ${ExperienceEducation(experiences, education)}
-    ${Projects(projects)}
-    ${Activity(activity)}
-    ${Articles(articles)}
-    ${Skills(skillCategories)}
-    ${Contact(personalInfo)}
-  </main>
-  ${Footer(personalInfo)}
-`;
+const renderApp = () => {
+  const { personalInfo, experiences, education, projects, articles, activity, skillCategories } = getPortfolioContent(language);
+  const copy = ui[language];
+  document.documentElement.lang = language;
+  document.title = language === 'es' ? 'Araceli Fradejas Muñoz | Portfolio Profesional' : 'Araceli Fradejas Muñoz | Professional Portfolio';
+  app.innerHTML = `
+    ${Header(personalInfo, copy, language)}
+    <main>
+      ${Hero(personalInfo, copy)}
+      ${About(personalInfo, copy)}
+      ${ExperienceEducation(experiences, education, copy)}
+      ${Projects(projects, copy)}
+      ${Activity(activity, copy)}
+      ${Articles(articles, copy)}
+      ${Skills(skillCategories, copy)}
+      ${Contact(personalInfo, copy)}
+    </main>
+    ${Footer(personalInfo, copy)}
+  `;
+  initHeaderEvents(() => {
+    language = language === 'es' ? 'en' : 'es';
+    localStorage.setItem('portfolio-language', language);
+    renderApp();
+  });
+  initExperienceEvents(experiences, education);
+};
 
-initHeaderEvents();
-initExperienceEvents(experiences, education);
+renderApp();

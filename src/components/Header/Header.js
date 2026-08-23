@@ -3,7 +3,8 @@ import './Header.css';
 /**
  * Componente Header con navegación responsive y logotipo AFM
  */
-export const Header = (personalInfo) => {
+export const Header = (personalInfo, copy, language) => {
+  const anchors = ['sobre-mi', 'trayectoria', 'proyectos', 'actualidad', 'articulos', 'habilidades', 'contacto'];
   return `
     <header class="header" id="top">
       <div class="container header-container">
@@ -12,23 +13,14 @@ export const Header = (personalInfo) => {
           <span class="header-brand-name">Araceli Fradejas</span>
         </a>
 
-        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="header-nav">
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="${copy.menu}" aria-expanded="false" aria-controls="header-nav">
           ☰
         </button>
 
         <nav class="header-nav" id="header-nav" aria-label="Navegación principal">
-          <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
-          <a href="#trayectoria" class="nav-link">Trayectoria</a>
-          <a href="#proyectos" class="nav-link">Proyectos</a>
-          <a href="#actualidad" class="nav-link">Actualidad</a>
-          <a href="#articulos" class="nav-link">Artículos</a>
-          <a href="#habilidades" class="nav-link">Habilidades</a>
-          <a href="#contacto" class="nav-link">Contacto</a>
+          ${copy.nav.map((label, index) => `<a href="#${anchors[index]}" class="nav-link">${label}</a>`).join('')}
         </nav>
-
-        <a href="#contacto" class="btn-primary header-cta">
-          <span>Hablemos</span> ✉️
-        </a>
+        <div class="header-actions"><button class="language-toggle" id="language-toggle" aria-label="${language === 'es' ? 'Switch to English' : 'Cambiar a español'}">${language === 'es' ? 'EN' : 'ES'}</button><a href="#contacto" class="btn-primary header-cta">${copy.talk}</a></div>
       </div>
     </header>
   `;
@@ -37,7 +29,7 @@ export const Header = (personalInfo) => {
 /**
  * Inicializador de eventos para el menú interactivo en móvil
  */
-export const initHeaderEvents = () => {
+export const initHeaderEvents = (onLanguageChange) => {
   const menuToggle = document.querySelector('#menu-toggle');
   const nav = document.querySelector('#header-nav');
   if (!menuToggle || !nav) return;
@@ -55,4 +47,5 @@ export const initHeaderEvents = () => {
       menuToggle.textContent = '☰';
     });
   });
+  document.querySelector('#language-toggle')?.addEventListener('click', onLanguageChange);
 };

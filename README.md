@@ -16,6 +16,7 @@ El enlace a la aplicación se incorporará tras completar el despliegue en Verce
 
 - **Renderizado dinámico mediante componentes**: La interfaz se construye en el DOM a través de JavaScript modular.
 - **Diseño Full Responsive**: Adaptación completa y cuidada para dispositivos móviles, tablets y pantallas de escritorio.
+- **Portfolio bilingüe**: Selector entre español e inglés con traducción completa y persistencia de la preferencia del visitante.
 - **Alternador dinámico de Experiencia y Estudios**: Sistema de pestañas interactivo gestionado por eventos en JavaScript para cambiar en tiempo real entre la trayectoria profesional y la formación/certificaciones.
 - **Galería de Proyectos**: Tarjetas interactivas con descripción, etiquetas tecnológicas y accesos directos a repositorios de GitHub y demos en producción.
 - **Sección de Artículos y Publicaciones**: Enlaces directos a artículos publicados en Medium sobre Inteligencia Artificial, transformación digital y mujeres en STEM (*The Scully Effect*).

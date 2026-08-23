@@ -87,6 +87,9 @@
   padding: 0.55rem 1.25rem;
   font-size: 0.875rem;
 }
+.header-actions { display: flex; align-items: center; gap: .65rem; }
+.language-toggle { min-width: 42px; padding: .5rem .65rem; color: var(--text-main); border: 1px solid var(--border-color); border-radius: var(--radius-full); font-size: .78rem; font-weight: 800; }
+.language-toggle:hover { border-color: var(--border-glow); color: var(--text-accent); }
 
 .menu-toggle-btn {
   display: none;
