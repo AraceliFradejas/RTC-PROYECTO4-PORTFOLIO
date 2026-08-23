@@ -10,7 +10,7 @@ Este ejercicio forma parte de la entrega del proyecto final del **Módulo 4: Web
 
 ### Demo
 
-El enlace a la aplicación se incorporará cuando finalice el desarrollo y se publique la primera versión estable.
+El enlace a la aplicación se incorporará tras completar el despliegue en Vercel.
 
 ### Funcionalidades
 
