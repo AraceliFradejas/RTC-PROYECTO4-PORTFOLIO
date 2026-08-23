@@ -4,13 +4,13 @@ export const personalInfo = {
   name: 'Araceli Fradejas Muñoz',
   monogram: 'AFM',
   title: 'Transformación Digital | Inteligencia Artificial | Desarrollo Web',
-  heroSubtitle: 'Me interesa entender mejor la tecnología que hay detrás de los proyectos que impulso y seguir aprendiendo con cosas prácticas, no solo con teoría.',
+  heroSubtitle: 'Conecto conocimiento de negocio, inteligencia artificial y desarrollo para entender mejor las soluciones que impulso y liderar su transformación.',
   about: {
-    lead: 'Soy bastante curiosa y me gusta entender no solo qué hace la tecnología, sino también cómo y para qué se usa, porque al final es lo que ayuda a explicarla mejor.',
+    lead: 'Una mente inquieta que ha decidido entender no solo el qué de la tecnología, sino también el cómo.',
     paragraphs: [
-      'Mi trayectoria en Línea Directa Aseguradora y en proyectos estratégicos me ha enseñado a mirar la tecnología desde el negocio, las personas y el impacto que tiene de verdad, no solo desde la parte técnica.',
-      'Ahora estoy ampliando esa base con desarrollo web, Python, GenAI y Power Platform, porque me gusta aprender haciendo y luego ir uniendo piezas.',
-      'También voy compartiendo parte del proceso en GitHub, LinkedIn y Medium, sobre todo cuando escribo sobre la barrera entre negocio y tecnología, IA con LLMs y agentes, innovación con sentido y proyectos propios.'
+      'Mi trayectoria en Línea Directa Aseguradora y en proyectos estratégicos me ha enseñado a mirar la tecnología desde el negocio, las personas y el impacto real.',
+      'Hoy amplío esa visión con desarrollo web, Python, GenAI y Power Platform: aprender, cuestionar, conectar y construir para liderar mejor.',
+      'Comparto el proceso en GitHub, LinkedIn y Medium, donde escribo sobre inteligencia artificial, aprendizaje continuo, proyectos propios y mujeres en STEM.'
     ],
     metrics: [
       { value: '2K', label: 'Seguidores en LinkedIn' },
@@ -30,33 +30,33 @@ export const experiences = [
     role: 'Transformación Digital e Inteligencia Artificial',
     company: 'Línea Directa Aseguradora',
     period: 'Trayectoria Profesional',
-    description: 'Participación en proyectos de transformación digital, rediseño de procesos y adopción de tecnología con foco en resultados reales.',
+    description: 'Liderazgo estratégico y ejecución de proyectos de transformación digital corporativa, rediseño de procesos críticos, adopción tecnológica y automatización empresarial.',
     highlights: [
-      'Gestión de iniciativas de digitalización con impacto en varias áreas',
-      'Uso de tecnología para mejorar procesos y reducir fricción operativa',
-      'Trabajo con equipos multidisciplinares en entornos ágiles'
+      'Gestión de iniciativas de digitalización transversales de alto impacto',
+      'Integración de tecnologías emergentes para la optimización operativa',
+      'Liderazgo de equipos multidisciplinares en metodologías ágiles'
     ]
   },
   {
     role: 'Desarrollo de soluciones GenAI y Low-Code',
     company: 'Proyectos formativos y personales',
     period: '2025 - Presente',
-    description: 'Diseño de aplicaciones con IA para experimentar con LLMs, RAG, asistentes y automatización, intentando que no se queden solo en la teoría.',
+    description: 'Diseño e implementación de aplicaciones inteligentes aprovechando modelos de lenguaje (LLMs), canalizaciones RAG, agentes conversacionales y automatización avanzada.',
     highlights: [
-      'Desarrollo de asistentes conversacionales y análisis de feedback',
-      'Creación de flujos con Microsoft Power Platform y Power BI',
-      'Interfaces web interactivas con Streamlit, Gradio y JavaScript'
+      'Desarrollo de asistentes conversacionales y análisis multilingüe de feedback',
+      'Implementación de flujos inteligentes con Microsoft Power Platform y Power BI',
+      'Creación de interfaces web interactivas con Streamlit, Gradio y JavaScript'
     ]
   },
   {
     role: 'Desarrolladora Web Frontend',
     company: 'Proyectos Web & Ecosistema JavaScript',
     period: '2025 - Presente',
-    description: 'Desarrollo de interfaces web responsivas, componentes reutilizables y consumo de APIs REST con JavaScript vanilla, intentando que todo quede claro y fácil de mantener.',
+    description: 'Desarrollo de interfaces web responsivas, componentes modulares reutilizables y consumo asíncrono de APIs REST con buenas prácticas y clean code.',
     highlights: [
-      'Arquitectura basada en componentes con Vite y JS vanilla',
-      'Diseño responsive con CSS Grid, Flexbox y animaciones',
-      'Trabajo con Git/GitHub y control de versiones'
+      'Arquitectura basada en componentes desacoplados con Vite y JS Vanilla',
+      'Diseño full responsive con CSS Grid, Flexbox y animaciones optimizadas',
+      'Control de versiones colaborativo y buenas prácticas en Git/GitHub'
     ]
   }
 ];
@@ -66,19 +66,19 @@ export const education = [
     degree: 'Formación en Desarrollo Web e IA',
     institution: 'ThePower TECH',
     period: 'En curso',
-    description: 'Formación enfocada en desarrollo frontend moderno: HTML5 semántico, CSS3, JavaScript ES6+, Vite y diseño responsive.'
+    description: 'Especialización intensiva en desarrollo frontend moderno: HTML5 semántico, CSS3 avanzado, JavaScript ES6+, Vite, APIs asíncronas, arquitectura de componentes y diseño responsive.'
   },
   {
     degree: 'GenAI Intensive Course Capstone',
     institution: 'Google / Kaggle Developers',
     period: '2025',
-    description: 'Formación en modelos de lenguaje, embeddings semánticos, RAG y despliegue de flujos de IA.'
+    description: 'Formación especializada en arquitectura de modelos de lenguaje, fine-tuning, embeddings semánticos, RAG (Retrieval-Augmented Generation) y despliegue de pipelines de IA.'
   },
   {
     degree: 'Microsoft Power Up Program · Cohort 23',
     institution: 'Microsoft',
     period: '2025',
-    description: 'Formación en modelado de datos con Dataverse, Power Apps, Power Automate y Power BI.'
+    description: 'Certificación en modelado de datos empresariales con Dataverse, diseño de Power Apps, flujos automatizados con Power Automate y dashboards con Power BI.'
   },
   {
     degree: 'MBA + Máster en Big Data & Business Intelligence',
@@ -92,7 +92,7 @@ export const projects = [
   {
     title: 'AFM Inspiration (Pinterest Async)',
     category: 'Desarrollo Web & APIs',
-    description: 'Proyecto web inspirado en Pinterest, hecho con Vite y JavaScript vanilla modular. Consume la API de Unsplash con búsqueda asíncrona, mosaico de imágenes y filtrado.',
+    description: 'Réplica dinámica de Pinterest desarrollada con Vite y JavaScript vanilla modular. Consume la API de Unsplash con búsqueda asíncrona, feed masonry y filtrado.',
     tags: ['JavaScript ES6+', 'Vite', 'Unsplash API', 'Async/Await', 'Responsive CSS'],
     repoUrl: 'https://github.com/AraceliFradejas/Proyecto-RTC-PROYECTO-PINTEREST-ASYNC',
     demoUrl: 'https://proyecto-rtc-proyecto-pinterest-asy.vercel.app/',
@@ -101,7 +101,7 @@ export const projects = [
   {
     title: 'GenAI Multilingual Feedback Platform',
     category: 'Inteligencia Artificial',
-    description: 'Proyecto para analizar feedback multilingüe con modelos de OpenAI/Gemini, embeddings y arquitectura RAG, pensado para que se vea qué aporta la IA cuando se usa con cabeza.',
+    description: 'Sistema inteligente de análisis y procesamiento de feedback de clientes multilingüe utilizando modelos de OpenAI/Gemini, embeddings y arquitectura RAG.',
     tags: ['GenAI', 'LLMs', 'Python', 'LangChain', 'Streamlit / Gradio'],
     repoUrl: 'https://github.com/AraceliFradejas',
     demoUrl: 'https://medium.com/@araceli.fradejas',
@@ -110,7 +110,7 @@ export const projects = [
   {
     title: 'KelceTS Business School Landing',
     category: 'Frontend & UI Design',
-    description: 'Landing page para una escuela de negocios con estructura semántica, animaciones suaves y diseño responsive.',
+    description: 'Landing page interactiva para escuela de negocios con estructura semántica, animaciones fluidas, paleta corporativa y diseño adaptativo a todos los dispositivos.',
     tags: ['HTML5', 'CSS3 Moderno', 'JavaScript', 'UI/UX', 'Full Responsive'],
     repoUrl: 'https://github.com/AraceliFradejas',
     demoUrl: 'https://github.com/AraceliFradejas',
@@ -119,7 +119,7 @@ export const projects = [
   {
     title: 'Oniria - Creative Web Experience',
     category: 'Diseño Web Creativo',
-    description: 'Experimento frontend con una interfaz interactiva, efectos visuales y varias microinteracciones.',
+    description: 'Experimento frontend de interfaz interactiva con efectos visuales avanzados, transiciones dinámicas y enfoque en microinteracciones de usuario.',
     tags: ['JavaScript', 'CSS Animations', 'Design System', 'Clean Code'],
     repoUrl: 'https://github.com/AraceliFradejas',
     demoUrl: 'https://github.com/AraceliFradejas',
@@ -128,7 +128,7 @@ export const projects = [
   {
     title: 'Power Platform & Business Analytics',
     category: 'Low-Code & Data',
-    description: 'Solución para automatizar la gestión de parking y operaciones con Dataverse, Power Automate y Power BI.',
+    description: 'Solución empresarial de automatización de gestión de parking y operaciones con Dataverse, flujos reactivos en Power Automate y cuadro de mando en Power BI.',
     tags: ['Power Apps', 'Power Automate', 'Dataverse', 'Power BI'],
     repoUrl: 'https://github.com/AraceliFradejas',
     demoUrl: 'https://medium.com/@araceli.fradejas',
@@ -141,7 +141,7 @@ export const articles = [
     title: 'The Scully Effect: How a 90s TV Character Helped Shape Women in STEM',
     platform: 'Medium',
     date: 'Febrero 2026',
-    description: 'Reflexión sobre cómo los referentes femeninos en la cultura y los medios influyen en la presencia de mujeres en tecnología y ciencia.',
+    description: 'Reflexión profunda sobre cómo los referentes femeninos en la cultura y los medios impulsan la presencia y liderazgo de las mujeres en la tecnología y la ciencia.',
     url: 'https://medium.com/@araceli.fradejas',
     readTime: '5 min de lectura'
   },
@@ -149,7 +149,7 @@ export const articles = [
     title: 'This is my AI Era: Building a Multilingual Customer Experience System with GenAI',
     platform: 'Medium',
     date: 'Abril 2025',
-    description: 'Guía práctica para desarrollar pipelines de análisis de sentimiento, extracción de insights y clasificación automática con modelos generativos.',
+    description: 'Guía práctica paso a paso para desarrollar pipelines de análisis de sentimiento, extracción de insights y clasificación automática con modelos generativos.',
     url: 'https://medium.com/@araceli.fradejas/this-is-my-ai-era-building-a-multilingual-customer-experience-system-with-genai-507f3f16fc2e',
     readTime: '7 min de lectura'
   },
@@ -167,19 +167,19 @@ export const activity = [
   {
     label: 'Visión profesional',
     title: 'Romper la barrera entre negocio y tecnología',
-    text: 'Seguir aprendiendo programación e IA para entender mejor las soluciones que lidero y no quedarme solo en la parte de gestión.',
+    text: 'Profundizar en programación e IA para entender, cuestionar y conectar mejor las soluciones que lidero.',
     url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_negocio-tecnolog%C3%ADa-liderar-activity-7380840495222124544-9LkN'
   },
   {
     label: 'Divulgación',
-    title: 'IA, LLMs y agentes: que funcione de verdad',
-    text: 'Una mirada práctica a los agentes, los LLMs, la adopción y el cambio cultural, sin vender humo.',
+    title: 'IA que funciona, no solo en PowerPoint',
+    text: 'Una mirada práctica a los agentes, los LLMs, la adopción y el cambio cultural desde la experiencia real.',
     url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_ia-llms-iaagents-activity-7387359699383431171-whzB'
   },
   {
     label: 'Innovación',
-    title: 'Innovación con sentido, no por poner la palabra IA',
-    text: 'Innovación, datos, IA y ciberseguridad desde la colaboración y con un propósito claro.',
+    title: 'Tecnología al servicio de las personas',
+    text: 'Innovación, datos, IA y ciberseguridad construidos desde la colaboración y con un propósito claro.',
     url: 'https://es.linkedin.com/posts/araceli-fradejas-munoz-transformaciondigital_innovaci%C3%B3n-inteligenciartificial-ia-activity-7491399043684667392-9-mo'
   }
 ];

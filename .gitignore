@@ -23,6 +23,4 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
-
-# Local source docs that should never be committed
 *.docx
