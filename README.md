@@ -6,15 +6,15 @@ Portfolio profesional desarrollado dentro del máster de ThePower TECH, en el m�
 
 ### Proyecto académico
 
-Este ejercicio forma parte de la entrega del proyecto final del **Módulo 4: Web Design Advanced**, dentro del máster de ThePower TECH. La aplicación se desarrollará con **Vite** y **JavaScript vanilla**, siguiendo una arquitectura modular por componentes, buenas prácticas de *clean code*, renderizado dinámico desde JavaScript y un máximo de 100 líneas de código JavaScript por componente.
+Este ejercicio forma parte de la entrega del proyecto final del **Módulo 4: Web Design Advanced**, dentro del máster de ThePower TECH. La aplicación está desarrollada con **Vite** y **JavaScript vanilla**, siguiendo una arquitectura modular por componentes, buenas prácticas de *clean code*, renderizado dinámico desde JavaScript y un máximo de 100 líneas de código JavaScript por componente.
 
 ### Demo
 
 El enlace a la aplicación se incorporará cuando finalice el desarrollo y se publique la primera versión estable.
 
-### Funcionalidades previstas
+### Funcionalidades
 
-- **Renderizado dinámico mediante componentes**: La interfaz se construirá en el DOM a través de JavaScript modular.
+- **Renderizado dinámico mediante componentes**: La interfaz se construye en el DOM a través de JavaScript modular.
 - **Diseño Full Responsive**: Adaptación completa y cuidada para dispositivos móviles, tablets y pantallas de escritorio.
 - **Alternador dinámico de Experiencia y Estudios**: Sistema de pestañas interactivo gestionado por eventos en JavaScript para cambiar en tiempo real entre la trayectoria profesional y la formación/certificaciones.
 - **Galería de Proyectos**: Tarjetas interactivas con descripción, etiquetas tecnológicas y accesos directos a repositorios de GitHub y demos en producción.
@@ -129,4 +129,4 @@ Araceli Fradejas Muñoz
 
 ### Nota final
 
-Este repositorio comienza con la documentación y la planificación iniciales. La estructura, las funcionalidades y los enlaces se actualizarán durante el desarrollo para reflejar únicamente el estado real del proyecto.
+Este proyecto es una entrega académica desarrollada con fines de formación dentro del máster de ThePower TECH. El contenido profesional procede de fuentes públicas de la autora y se mantendrá actualizado a medida que evolucione su trayectoria.

@@ -1,0 +1,4 @@
+.footer { padding: 1.5rem 0; border-top: 1px solid var(--border-color); }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: var(--text-secondary); font-size: .82rem; }
+.footer strong { color: var(--text-accent); }
+@media (max-width: 680px) { .footer-inner { flex-direction: column; text-align: center; } }

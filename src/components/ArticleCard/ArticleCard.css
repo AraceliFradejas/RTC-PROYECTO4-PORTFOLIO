@@ -1,0 +1,5 @@
+.article-card { padding: 1.6rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); }
+.article-card > div { display: flex; justify-content: space-between; color: var(--text-accent); font-size: .78rem; font-weight: 700; text-transform: uppercase; }
+.article-card h3 { margin: 1rem 0 .7rem; font-size: 1.16rem; }
+.article-card p { color: var(--text-secondary); margin-bottom: 1.2rem; }
+.article-card a { color: var(--text-accent); font-weight: 700; font-size: .86rem; }

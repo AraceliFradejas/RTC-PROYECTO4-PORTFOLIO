@@ -1,0 +1,2 @@
+.articles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+@media (max-width: 900px) { .articles-grid { grid-template-columns: 1fr; } }
