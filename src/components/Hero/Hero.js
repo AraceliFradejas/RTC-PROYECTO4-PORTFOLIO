@@ -25,7 +25,7 @@ export const Hero = (info, copy) => {
         </div>
         <div class="hero-portrait-wrap">
           <div class="portrait-accent" aria-hidden="true"></div>
-          <img class="hero-portrait" src="/araceli-fradejas.jpg" alt="Araceli Fradejas Muñoz en su entorno de trabajo" width="460" height="460" />
+          <img class="hero-portrait" src="/araceli-fradejas.jpg" alt="Araceli Fradejas Muñoz en su entorno de trabajo" width="460" height="460" decoding="async" fetchpriority="high" />
           <p class="portrait-note"><strong>${copy.curiosity}</strong><span>${copy.location}</span></p>
         </div>
       </div>

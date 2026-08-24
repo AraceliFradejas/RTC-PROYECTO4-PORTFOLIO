@@ -64,7 +64,7 @@ export const experiences = [
 export const education = [
   {
     degree: 'Formación en Desarrollo Web e IA',
-    institution: 'ThePower TECH',
+    institution: 'The Power TECH',
     period: 'En curso',
     description: 'Especialización intensiva en desarrollo frontend moderno: HTML5 semántico, CSS3 avanzado, JavaScript ES6+, Vite, APIs asíncronas, arquitectura de componentes y diseño responsive.'
   },

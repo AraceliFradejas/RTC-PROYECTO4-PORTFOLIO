@@ -2,11 +2,11 @@
 
 ## Versión en castellano
 
-Portfolio profesional desarrollado dentro del máster de ThePower TECH, en el módulo de **Web Design Advanced**. El proyecto presenta mi trayectoria en Transformación Digital, Inteligencia Artificial y Desarrollo Web mediante una experiencia moderna, interactiva, bilingüe y completamente responsive.
+Portfolio profesional desarrollado dentro del máster de The Power TECH, en el módulo de **Web Design Advanced**. El proyecto presenta mi trayectoria en Transformación Digital, Inteligencia Artificial y Desarrollo Web mediante una experiencia moderna, interactiva, bilingüe y completamente responsive.
 
 ### Proyecto académico
 
-Este ejercicio forma parte de la entrega del proyecto final del **Módulo 4: Web Design Advanced**, dentro del máster de ThePower TECH. La aplicación está desarrollada con Vite y JavaScript vanilla, siguiendo una arquitectura modular por componentes, buenas prácticas de *clean code* y renderizado dinámico desde JavaScript.
+Este ejercicio forma parte de la entrega del proyecto final del **Módulo 4: Web Design Advanced**, dentro del máster de The Power TECH. La aplicación está desarrollada con Vite y JavaScript vanilla, siguiendo una arquitectura modular por componentes, buenas prácticas de *clean code* y renderizado dinámico desde JavaScript.
 
 Cada componente tiene su propio archivo CSS y ningún componente JavaScript supera las 100 líneas de código.
 
@@ -119,17 +119,17 @@ La aplicación está desplegada en Vercel y conectada al repositorio público de
 
 ### Nota final
 
-Este proyecto es una entrega académica desarrollada con fines formativos dentro del máster de ThePower TECH. El portfolio evolucionará junto con mi aprendizaje, mis proyectos y mi trayectoria profesional.
+Este proyecto es una entrega académica desarrollada con fines formativos dentro del máster de The Power TECH. El portfolio evolucionará junto con mi aprendizaje, mis proyectos y mi trayectoria profesional.
 
 ---
 
 ## English version
 
-Professional portfolio developed as part of the ThePower TECH master's program, within the **Web Design Advanced** module. The project presents my experience in Digital Transformation, Artificial Intelligence and Web Development through a modern, interactive, bilingual and fully responsive experience.
+Professional portfolio developed as part of the The Power TECH master's program, within the **Web Design Advanced** module. The project presents my experience in Digital Transformation, Artificial Intelligence and Web Development through a modern, interactive, bilingual and fully responsive experience.
 
 ### Academic project
 
-This project is the final assignment for **Module 4: Web Design Advanced** of the ThePower TECH master's program. The application is built with Vite and vanilla JavaScript, following a modular component architecture, *clean code* practices and dynamic JavaScript rendering.
+This project is the final assignment for **Module 4: Web Design Advanced** of the The Power TECH master's program. The application is built with Vite and vanilla JavaScript, following a modular component architecture, *clean code* practices and dynamic JavaScript rendering.
 
 Each component has its own CSS file, and no JavaScript component exceeds 100 lines of code.
 
@@ -242,4 +242,4 @@ The application is deployed on Vercel and connected to the public GitHub reposit
 
 ### Final note
 
-This project is an academic assignment developed for educational purposes as part of the ThePower TECH master's program. The portfolio will continue to evolve alongside my learning, projects and professional journey.
+This project is an academic assignment developed for educational purposes as part of the The Power TECH master's program. The portfolio will continue to evolve alongside my learning, projects and professional journey.

@@ -12,7 +12,8 @@ import { Contact } from './components/Contact/Contact.js';
 import { Footer } from './components/Footer/Footer.js';
 
 const app = document.querySelector('#app');
-let language = localStorage.getItem('portfolio-language') || 'es';
+const savedLanguage = localStorage.getItem('portfolio-language');
+let language = savedLanguage === 'en' ? 'en' : 'es';
 
 const renderApp = () => {
   const { personalInfo, experiences, education, projects, articles, activity, skillCategories } = getPortfolioContent(language);
